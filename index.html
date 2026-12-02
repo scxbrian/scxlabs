@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCX Labs | Consumer software and backend infrastructure</title>
+<meta name="description" content="SCX Labs is an independent software studio in Kenya building consumer products, custom systems, APIs and self-hosted infrastructure.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="SCX Labs home"><img src="assets/logo.svg" alt="" height="32"><span>SCX Labs</span></a>
+    <nav class="nav-links" id="menu" aria-label="Main">
+      <a href="#products">Products</a>
+      <a href="#services">Services</a>
+      <a href="#infrastructure">Infrastructure</a>
+      <a href="#about">About</a>
+      <a class="btn btn-dark nav-cta-m" href="#contact" data-open-modal>Start a project <i>&rarr;</i></a>
+    </nav>
+    <a class="btn btn-dark nav-cta" href="#contact" data-open-modal>Start a project <i>&rarr;</i></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <svg class="scribble s-left" viewBox="0 0 200 220" aria-hidden="true"><path pathLength="1" d="M150 30c-40-14-90 10-80 40 8 24 70 14 66 42-4 26-60 22-86 52 30 6 60-8 70 14-20 24-50 30-76 40"/></svg>
+  <svg class="scribble s-right" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M20 10c4 24 6 48 4 78M40 60c20-14 36-20 56-22M44 82c16-10 30-14 48-14"/></svg>
+
+  <div class="wrap hero-copy">
+    <h1>We build reliable consumer
+      <span class="ringed">software<svg viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true"><ellipse pathLength="1" cx="150" cy="45" rx="144" ry="38"/></svg></span>
+      &amp; backend infrastructure</h1>
+    <p class="lead">SCX Labs is an independent software studio crafting everyday digital tools for users, and engineering custom systems, APIs and self-hosted infrastructure for growing teams.</p>
+    <div class="actions">
+      <a class="btn btn-dark btn-lg" href="#contact" data-open-modal>Work with us <i>&rarr;</i></a>
+      <a class="link-arrow" href="#products">Explore our products <i>&darr;</i></a>
+    </div>
+  </div>
+
+  <!--
+    HERO SHOWCASE: edit anything in here whenever you like.
+    Each tab = one <button data-tab="..."> plus one <figure id="..."> below.
+    To change a screenshot: replace the file in assets/images/ (keep the name),
+    or point src="" at a new file (PNG, JPG, WEBP or SVG all work).
+    Best size: about 1600x900. Taller images are cropped from the top.
+    To add a tab: copy a button and a figure, give them a matching new id.
+    To use ONE big image with no tabs: delete the tab bar and keep one figure.
+  -->
+  <div class="wrap">
+    <div class="showcase" id="showcase">
+      <div class="showcase-bar" role="tablist" aria-label="Product previews">
+        <img class="bar-logo" src="assets/logo.svg" alt="" height="22">
+        <button role="tab" class="tab is-on" data-tab="shot-synchela" aria-selected="true">SyncHela</button>
+        <button role="tab" class="tab" data-tab="shot-flowsignal" aria-selected="false">FlowSignal</button>
+        <button role="tab" class="tab" data-tab="shot-status" aria-selected="false">System status</button>
+      </div>
+      <div class="showcase-body">
+        <figure id="shot-synchela" class="shot is-on" role="tabpanel"><img src="assets/images/hero-synchela.svg" alt="SyncHela ledger preview"></figure>
+        <figure id="shot-flowsignal" class="shot" role="tabpanel"><img src="assets/images/hero-flowsignal.svg" alt="FlowSignal event stream preview"></figure>
+        <figure id="shot-status" class="shot" role="tabpanel"><img src="assets/images/hero-status.svg" alt="Infrastructure status preview"></figure>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lime strip: swap the names below for your own stack, or drop in logo images -->
+  <div class="strip">
+    <div class="wrap">
+      <p>Engineered with production-grade tools and infrastructure</p>
+      <ul class="stack">
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c-6 0-6 2.600-6 4v3h6v1H7c-3 0-5 2-5 6s2 6 4.500 6H9v-3c0-2 2-4 4-4h6c2 0 3-1.500 3-3V7c0-2-2-4-6-4Z"/><path d="M16 29c6 0 6-2.600 6-4v-3h-6v-1h9c3 0 5-2 5-6s-2-6-4.500-6H23v3c0 2-2 4-4 4h-6c-2 0-3 1.500-3 3v6c0 2 2 4 6 4Z"/></svg>Python</li>
+        <li><b class="go">GO</b>Go</li>
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="8" rx="11" ry="5"/><path d="M5 12v6c0 2.800 5 5 11 5s11-2.200 11-5v-6c0 2.800-5 5-11 5S5 14.800 5 12Z"/><path d="M5 21v3c0 2.800 5 5 11 5s11-2.200 11-5v-3c0 2.800-5 5-11 5S5 23.800 5 21Z"/></svg>PostgreSQL</li>
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 14h28c-1 7-7 13-16 13C7 27 3 22 2 14Z"/><rect x="6" y="9" width="4" height="4"/><rect x="11" y="9" width="4" height="4"/><rect x="16" y="9" width="4" height="4"/><rect x="11" y="4" width="4" height="4"/></svg>Docker</li>
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c-3 0-4 4-4 8 0 3-4 6-4 11 0 3 2 4 4 4 1 0 2-1 4-1s3 1 4 1c2 0 4-1 4-4 0-5-4-8-4-11 0-4-1-8-4-8Z"/></svg>Linux</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRODUCTS ===== -->
+<section class="section" id="products">
+  <div class="wrap">
+    <div class="head center">
+      <h2>Built in-house for everyday use</h2>
+      <p>We design, ship and maintain our own consumer products, which gives us battle-tested experience in real-world reliability.</p>
+    </div>
+    <svg class="smile" viewBox="0 0 120 50" aria-hidden="true"><path d="M8 12c14 22 60 30 104 16"/><circle cx="62" cy="9" r="3"/><circle cx="92" cy="12" r="3"/></svg>
+    <div class="grid3">
+      <!-- Update the href values with your real product links -->
+      <article class="card">
+        <h3 class="tag-title"><span class="mark">Personal finance</span></h3>
+        <p class="big">SyncHela</p>
+        <div class="inner"><p>Automated expense tracking, M-Pesa SMS ingestion and double-entry ledger reconciliation built for clarity.</p></div>
+        <a class="link-arrow" href="#">Launch SyncHela <i>&rarr;</i></a>
+      </article>
+      <article class="card">
+        <h3 class="tag-title"><span class="mark">Consumer platform</span></h3>
+        <p class="big">Hudumiwa</p>
+        <div class="inner"><p>Streamlining service access and everyday digital workflows for Kenyan users.</p></div>
+        <a class="link-arrow" href="https://hudumiwa.co.ke" target="_blank" rel="noopener">Visit Hudumiwa <i>&rarr;</i></a>
+      </article>
+      <article class="card">
+        <h3 class="tag-title"><span class="mark">Developer and data tool</span></h3>
+        <p class="big">FlowSignal</p>
+        <div class="inner"><p>Real-time event tracking, alerts and clean signal routing for modern applications.</p></div>
+        <a class="link-arrow" href="#">Explore FlowSignal <i>&rarr;</i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="head center">
+      <h2>Engineering, infrastructure and maintenance for your team</h2>
+      <p>Whether you are launching a new product from scratch or need an engineer to stabilise and host your existing stack, we handle the technical heavy lifting.</p>
+    </div>
+
+    <div class="rows">
+      <div class="row">
+        <div class="panel p-yellow">
+          <span class="brush b1"></span>
+          <div class="ui">
+            <div class="ui-top"><span class="pill">POST</span><code>/api/v1/orders</code></div>
+            <pre>{
+  "status": "created",
+  "id": 4821,
+  "latency_ms": 38
+}</pre>
+          </div>
+        </div>
+        <span class="node">01</span>
+        <div class="txt">
+          <h3>Custom product builds</h3>
+          <p>End-to-end backend systems, REST APIs and responsive web applications built with Python, FastAPI, Go and PostgreSQL. Built to ship fast and stay maintainable.</p>
+          <ul class="ticks"><li>Clean, version-controlled codebases</li><li>Tested APIs and databases</li></ul>
+          <a class="link-arrow sm" href="#contact" data-open-modal>Get in touch <i>&rarr;</i></a>
+        </div>
+      </div>
+
+      <div class="row flip" id="infrastructure">
+        <div class="txt">
+          <h3>Infrastructure and deployment</h3>
+          <p>Linux server provisioning, Docker containerisation, reverse proxies, automated SSL, and cost-efficient VPS or bare-metal architecture without bloated cloud bills.</p>
+          <ul class="ticks"><li>Docker, Nginx and automatic SSL</li><li>Predictable monthly hosting costs</li></ul>
+          <a class="link-arrow sm" href="#contact" data-open-modal>Get in touch <i>&rarr;</i></a>
+        </div>
+        <span class="node">02</span>
+        <div class="panel p-purple">
+          <span class="brush b2"></span>
+          <div class="ui">
+            <div class="ui-top"><b>Containers</b><span class="pill">3 running</span></div>
+            <div class="li"><i class="dot"></i>api-gateway<em>Up 12d</em></div>
+            <div class="li"><i class="dot"></i>postgres<em>Up 12d</em></div>
+            <div class="li"><i class="dot"></i>nginx-proxy<em>Up 12d</em></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="panel p-peach">
+          <span class="brush b1"></span>
+          <div class="ui gauge-ui">
+            <div class="ui-top"><b>Uptime</b></div>
+            <div class="gauge"><svg viewBox="0 0 120 70"><path class="g-bg" d="M12 62a48 48 0 0 1 96 0"/><path class="g-fg" d="M12 62a48 48 0 0 1 96 0" pathLength="100" stroke-dasharray="90 100"/></svg><strong>99.9%</strong></div>
+            <div class="note">Backups ran at 02:00</div>
+          </div>
+        </div>
+        <span class="node">03</span>
+        <div class="txt">
+          <h3>Management and maintenance</h3>
+          <p>Ongoing system monitoring, automated database backups, security patching, performance tuning and feature updates so your software stays online 24/7.</p>
+          <ul class="ticks"><li>Monitoring and automated backups</li><li>Security patches and tuning</li></ul>
+          <a class="link-arrow sm" href="#contact" data-open-modal>Get in touch <i>&rarr;</i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="head split">
+      <h2>No agency bloat. Direct engineering.</h2>
+      <a class="btn btn-dark" href="#contact" data-open-modal>Start a project <i>&rarr;</i></a>
+    </div>
+    <div class="dark-panel">
+      <div class="steps">
+        <div class="step"><span class="num">1</span><h3>Scope and architecture</h3><p>Clear technical specs, realistic timelines and transparent pricing before a single line of code is written.</p></div>
+        <div class="step"><span class="num">2</span><h3>Build and ship</h3><p>Weekly working previews, clean version-controlled codebases, and thorough database and API testing.</p></div>
+        <div class="step"><span class="num">3</span><h3>Host and maintain</h3><p>Smooth deployment to your infrastructure or ours, backed by continuous monitoring and long-term support.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CLOSING CTA ===== -->
+<section class="cta" id="contact">
+  <svg class="deco d1" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3v34M5 11l30 18M5 29l30-18"/></svg>
+  <svg class="deco d2" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3v34M5 11l30 18M5 29l30-18"/></svg>
+  <svg class="deco d3" viewBox="0 0 160 160" aria-hidden="true"><path d="M30 80c-20-30 20-60 50-40s20 70-20 70-50-40-10-60"/></svg>
+  <div class="wrap">
+    <h2>Have a product idea or an infrastructure bottleneck?</h2>
+    <p>Tell us what you are building or running, and we will map out the cleanest technical path forward.</p>
+    <button class="btn btn-dark btn-lg" data-open-modal>Get in touch <i>&rarr;</i></button>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top"><img src="assets/logo-white.svg" alt="" height="32"><span>SCX Labs</span></a>
+        <p>Consumer software and backend infrastructure studio based in Kenya.</p>
+        <a class="social" href="https://github.com/scxbrian" target="_blank" rel="noopener" aria-label="SCX Labs on GitHub"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.200 19.500c.5.100.700-.200.700-.500v-1.900c-2.800.600-3.400-1.200-3.400-1.200-.5-1.200-1.100-1.500-1.100-1.500-.9-.6.100-.6.100-.6 1 .1 1.500 1 1.500 1 .9 1.500 2.300 1.100 2.900.8.100-.7.400-1.100.6-1.300-2.200-.3-4.600-1.100-4.600-5 0-1.100.4-2 1-2.700-.1-.3-.4-1.300.1-2.700 0 0 .8-.3 2.700 1a9.400 9.400 0 0 1 5 0c1.900-1.300 2.700-1 2.700-1 .5 1.400.2 2.400.1 2.700.6.700 1 1.600 1 2.700 0 3.900-2.400 4.700-4.600 5 .4.300.7.900.7 1.800v2.700c0 .3.200.6.700.5A10 10 0 0 0 12 2Z"/></svg></a>
+      </div>
+      <div><h4>Products</h4><a href="#products">SyncHela</a><a href="https://hudumiwa.co.ke" target="_blank" rel="noopener">Hudumiwa</a><a href="#products">FlowSignal</a></div>
+      <div><h4>Services</h4><a href="#services">Custom development</a><a href="#infrastructure">Server and Docker infra</a><a href="#services">Maintenance retainers</a></div>
+      <div><h4>Contact and legal</h4><a href="mailto:hello@scxlabs.co.ke">hello@scxlabs.co.ke</a><a href="https://github.com/scxbrian" target="_blank" rel="noopener">GitHub</a><a href="#">Privacy policy</a><a href="#">Terms of service</a></div>
+    </div>
+    <p class="copy">&copy; 2026 SCX Labs. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Inquiry modal -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="m-close" data-close-modal aria-label="Close">&times;</button>
+    <h3 id="m-title">Tell us what you need</h3>
+    <p>We reply within one working day.</p>
+    <form id="inquiry" novalidate>
+      <label>Name<input name="name" type="text" autocomplete="name" required></label>
+      <label>Email or WhatsApp<input name="contact" type="text" autocomplete="email" required></label>
+      <label>What do you need help with?<textarea name="message" rows="4" required></textarea></label>
+      <p class="msg" id="form-msg" role="status"></p>
+      <button class="btn btn-dark btn-lg" type="submit">Send message <i>&rarr;</i></button>
+    </form>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
